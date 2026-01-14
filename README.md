@@ -1,2 +1,2 @@
 # taskmate
-First React Project
+Manage Your Task
